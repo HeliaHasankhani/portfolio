@@ -1,0 +1,50 @@
+.frame {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.tl {
+  top: -1px;
+  inset-inline-start: -1px;
+  border-top: 1px solid var(--accent);
+  border-inline-start: 1px solid var(--accent);
+}
+.tr {
+  top: -1px;
+  inset-inline-end: -1px;
+  border-top: 1px solid var(--accent);
+  border-inline-end: 1px solid var(--accent);
+}
+.bl {
+  bottom: -1px;
+  inset-inline-start: -1px;
+  border-bottom: 1px solid var(--accent);
+  border-inline-start: 1px solid var(--accent);
+}
+.br {
+  bottom: -1px;
+  inset-inline-end: -1px;
+  border-bottom: 1px solid var(--accent);
+  border-inline-end: 1px solid var(--accent);
+}
+
+.label {
+  position: absolute;
+  top: -22px;
+  inset-inline-start: 0;
+  font-family: var(--font-ui-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}

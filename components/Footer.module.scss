@@ -1,0 +1,13 @@
+.footer {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--font-ui-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--line);
+}
