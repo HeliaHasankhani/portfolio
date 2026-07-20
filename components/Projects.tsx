@@ -8,7 +8,16 @@ import Reveal from "./Reveal";
 import ViewportFrame from "./ViewportFrame";
 import styles from "./Projects.module.scss";
 
-type ProjectItem = (typeof content)["en"]["projects"]["items"][number];
+type ProjectLink = { label: string; href: string };
+
+type ProjectItem = {
+  tag: string;
+  title: string;
+  period: string;
+  description: string;
+  stack: readonly string[];
+  link?: ProjectLink;
+};
 
 function ProjectCard({ item, flagship }: { item: ProjectItem; flagship?: boolean }) {
   const cardRef = useRef<HTMLDivElement>(null);
